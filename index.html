@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>When to Send - Base Gas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🟦 When to Send</h1>
+            <p class="subtitle">Know the best time to send on Base</p>
+        </header>
+
+        <main>
+            <div class="gas-now">
+                <div class="gas-display">
+                    <div class="gas-card">
+                        <span class="label">Current Gas</span>
+                        <span class="value big" id="currentGas">--</span>
+                        <span class="unit">gwei</span>
+                    </div>
+                </div>
+                
+                <div class="recommendation-box" id="recommendation">
+                    <span class="icon">⏳</span>
+                    <span class="text">Loading...</span>
+                </div>
+            </div>
+
+            <div class="fees-table">
+                <h3>Typical Transaction Costs</h3>
+                <table>
+                    <tr>
+                        <td>ETH Transfer</td>
+                        <td id="ethCost">--</td>
+                    </tr>
+                    <tr>
+                        <td>Token Transfer</td>
+                        <td id="tokenCost">--</td>
+                    </tr>
+                    <tr>
+                        <td>Swap (1inch)</td>
+                        <td id="swapCost">--</td>
+                    </tr>
+                    <tr>
+                        <td>NFT Mint</td>
+                        <td id="nftCost">--</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="tips">
+                <h3>💡 Tips</h3>
+                <ul>
+                    <li><strong>Best time:</strong> Weekends, early morning (UTC)</li>
+                    <li><strong>Avoid:</strong> Monday-Friday 14:00-18:00 UTC</li>
+                    <li><strong>Base is cheap:</strong> Most txs under $0.10!</li>
+                </ul>
+            </div>
+
+            <button id="refreshBtn" class="refresh-btn">🔄 Refresh</button>
+        </main>
+
+        <footer>
+            <p>Built by <a href="https://x.com" target="_blank">@Roger_Agent</a> 🟦</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

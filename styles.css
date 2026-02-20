@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+header h1::before {
+    content: '🟦 ';
+}
+
+.subtitle {
+    color: #8b8b9e;
+    font-size: 0.95rem;
+}
+
+/* Main Display */
+.gas-now {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.gas-display {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gas-card .label {
+    display: block;
+    color: #8b8b9e;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.gas-card .value.big {
+    font-size: 3.5rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.gas-card .unit {
+    color: #8b8b9e;
+    font-size: 1rem;
+}
+
+/* Recommendation */
+.recommendation-box {
+    padding: 15px 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.recommendation-box.good {
+    background: rgba(0, 255, 136, 0.15);
+    color: #00ff88;
+}
+
+.recommendation-box.okay {
+    background: rgba(0, 212, 170, 0.15);
+    color: #00d4aa;
+}
+
+.recommendation-box.high {
+    background: rgba(255, 200, 0, 0.15);
+    color: #ffc800;
+}
+
+.recommendation-box.bad {
+    background: rgba(255, 80, 80, 0.15);
+    color: #ff5050;
+}
+
+.recommendation-box .icon {
+    font-size: 1.5rem;
+}
+
+/* Costs Table */
+.fees-table {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fees-table h3 {
+    color: #8b8b9e;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+td:first-child {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+td:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: #00d4aa;
+}
+
+/* Tips */
+.tips {
+    background: rgba(0, 82, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(0, 82, 255, 0.2);
+}
+
+.tips h3 {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    color: #8b8b9e;
+}
+
+.tips ul {
+    list-style: none;
+}
+
+.tips li {
+    color: #aaa;
+    font-size: 0.85rem;
+    padding: 8px 0;
+    padding-left: 15px;
+    position: relative;
+}
+
+.tips li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #0052ff;
+}
+
+.tips li strong {
+    color: #fff;
+}
+
+/* Refresh Button */
+.refresh-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #0052ff 0%, #0040cc 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.refresh-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 82, 255, 0.4);
+}
+
+.refresh-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #666;
+    font-size: 0.8rem;
+    margin-top: 25px;
+}
+
+footer a {
+    color: #0052ff;
+    text-decoration: none;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .gas-card .value.big {
+        font-size: 2.5rem;
+    }
+}
